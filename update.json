@@ -1,10 +1,10 @@
 {
-    "versionCode":  4,
-    "versionName":  "0.3.0",
-    "file":  "dothome-4.apk",
-    "size":  2548335,
-    "sha256":  "238ec8262aab47c47aad210e760fe716aff966bfe284017f59e41600d41f8bc1",
-    "profile":  "dothome-4.dm",
-    "profileSha256":  "e1ea5d72ced903b1079ffc8770a22bb52c1cda78a17f24d79a554c6b1e290f04",
-    "notes":  "フォルダ、長押しでの移動、2つの検索欄、音楽のウィジェット、アプリ名を出さない表示、使い方の案内"
+    "versionCode":  5,
+    "versionName":  "0.4.0",
+    "file":  "dothome-5.apk",
+    "size":  2580599,
+    "sha256":  "99b6a4399e95c7981d17befd82e08e10ed78a6da342476881b90c1a27278f541",
+    "profile":  "dothome-5.dm",
+    "profileSha256":  "2ea20ee4cdb850785dd8ddcf2b146439253c868b1a80bc60c3314f3db71adc33",
+    "notes":  "時計を長押しで動かせるようにし、大きさと見た目（ドット、細い数字、丸い時計）を選べるようにした。段を1つ増やし、上にも物を置けるようにした。メニュー、設定、フォルダ、アプリ一覧、アイコンの見た目を新しくした。"
 }
