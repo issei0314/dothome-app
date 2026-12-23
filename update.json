@@ -1,8 +1,10 @@
 {
-    "versionCode":  3,
-    "versionName":  "0.2.1",
-    "file":  "dothome-3.apk",
-    "size":  2367967,
-    "sha256":  "cacf783bca456471e74ebc4f8ec813737d7e66a7af6f9b81cc079d3109d51e27",
-    "notes":  "更新ボタンに対応"
+    "versionCode":  4,
+    "versionName":  "0.3.0",
+    "file":  "dothome-4.apk",
+    "size":  2548335,
+    "sha256":  "238ec8262aab47c47aad210e760fe716aff966bfe284017f59e41600d41f8bc1",
+    "profile":  "dothome-4.dm",
+    "profileSha256":  "e1ea5d72ced903b1079ffc8770a22bb52c1cda78a17f24d79a554c6b1e290f04",
+    "notes":  "フォルダ、長押しでの移動、2つの検索欄、音楽のウィジェット、アプリ名を出さない表示、使い方の案内"
 }
