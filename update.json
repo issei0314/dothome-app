@@ -1,10 +1,10 @@
 {
-    "versionCode":  9,
-    "versionName":  "0.8.0",
-    "file":  "dothome-9.apk",
-    "size":  2925291,
-    "sha256":  "d22fa84ab0eeb1ef769e1db253e62fffb6c5a5d0af36db0047381b78dc217102",
-    "profile":  "dothome-9.dm",
-    "profileSha256":  "8d9a760e46c1666ce3641fb37423c549fff472e681d7c5fec20d8ed74cf7c4aa",
-    "notes":  "AIの答えが、アプリを開かずにホームの中に出るようにしました。翻訳や要約は、文をコピーしてボタンを押すだけです。"
+    "versionCode":  10,
+    "versionName":  "0.9.0",
+    "file":  "dothome-10.apk",
+    "size":  2958471,
+    "sha256":  "f1bc7cc9a57b45863cda243219ff875bb03b8d7f2f6861989e1e259a06336c76",
+    "profile":  "dothome-10.dm",
+    "profileSha256":  "5278d9fd0525e1a7f51abe0378e28c2fc195da9177eed891fbb2213a217fdf3b",
+    "notes":  "AIのページの上に、Claude、GPT、Geminiの球が転がるポスター。声と写真でもClaudeに聞けるように"
 }
