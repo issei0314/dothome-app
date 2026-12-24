@@ -1,10 +1,10 @@
 {
-    "versionCode":  8,
-    "versionName":  "0.7.0",
-    "file":  "dothome-8.apk",
-    "size":  2826987,
-    "sha256":  "eaf0868a7e360a9bcd036e8f1588c3da3b063b16f9e6b83f6a3ad48a755b0515",
-    "profile":  "dothome-8.dm",
-    "profileSha256":  "81fe93f8d6931f42492c9ce478728226ef4a9e376ae5d6fc673f4d76d7767cc5",
-    "notes":  "フォルダの背景を黒いガラスに変更。AIのページに、コピーした文を渡すボタンと、AIごとの今日使った時間・稼働状況を追加"
+    "versionCode":  9,
+    "versionName":  "0.8.0",
+    "file":  "dothome-9.apk",
+    "size":  2925291,
+    "sha256":  "d22fa84ab0eeb1ef769e1db253e62fffb6c5a5d0af36db0047381b78dc217102",
+    "profile":  "dothome-9.dm",
+    "profileSha256":  "8d9a760e46c1666ce3641fb37423c549fff472e681d7c5fec20d8ed74cf7c4aa",
+    "notes":  "AIの答えが、アプリを開かずにホームの中に出るようにしました。翻訳や要約は、文をコピーしてボタンを押すだけです。"
 }
