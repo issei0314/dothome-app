@@ -1,10 +1,10 @@
 {
-    "versionCode":  7,
-    "versionName":  "0.6.0",
-    "file":  "dothome-7.apk",
-    "size":  2728683,
-    "sha256":  "dab12905e5be8b7cb6f609dd9696f68db367b3bea4d919de2327aeb1b9d9fcf9",
-    "profile":  "dothome-7.dm",
-    "profileSha256":  "1f0a9b6488ba4d93667a3a085ef90e82c3fd3cfb40f8e277f02dc4750389d812",
-    "notes":  "AIのページと最新モデルのニュース、テーマごとのページ、自作の検索欄・音楽・電池"
+    "versionCode":  8,
+    "versionName":  "0.7.0",
+    "file":  "dothome-8.apk",
+    "size":  2826987,
+    "sha256":  "eaf0868a7e360a9bcd036e8f1588c3da3b063b16f9e6b83f6a3ad48a755b0515",
+    "profile":  "dothome-8.dm",
+    "profileSha256":  "81fe93f8d6931f42492c9ce478728226ef4a9e376ae5d6fc673f4d76d7767cc5",
+    "notes":  "フォルダの背景を黒いガラスに変更。AIのページに、コピーした文を渡すボタンと、AIごとの今日使った時間・稼働状況を追加"
 }
