@@ -1,10 +1,10 @@
 {
-    "versionCode":  10,
-    "versionName":  "0.9.0",
-    "file":  "dothome-10.apk",
-    "size":  2958471,
-    "sha256":  "f1bc7cc9a57b45863cda243219ff875bb03b8d7f2f6861989e1e259a06336c76",
-    "profile":  "dothome-10.dm",
-    "profileSha256":  "5278d9fd0525e1a7f51abe0378e28c2fc195da9177eed891fbb2213a217fdf3b",
-    "notes":  "AIのページの上に、Claude、GPT、Geminiの球が転がるポスター。声と写真でもClaudeに聞けるように"
+    "versionCode":  11,
+    "versionName":  "0.10.0",
+    "file":  "dothome-11.apk",
+    "size":  2991247,
+    "sha256":  "1983dd3b96dd0b163290a3270ef6e9c235763f4ff7aa0b0c0e692d3514f51e19",
+    "profile":  "dothome-11.dm",
+    "profileSha256":  "f2308ef87243742bca90ed4a6add7013cf1ae20dcac6d5b22ca44e5853a07947",
+    "notes":  "フォルダの赤をお知らせの印に。残りのギガと日数を出す部品を追加"
 }
