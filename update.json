@@ -1,10 +1,10 @@
 {
-    "versionCode":  6,
-    "versionName":  "0.5.0",
-    "file":  "dothome-6.apk",
-    "size":  2646131,
-    "sha256":  "59fa5050bed558cd89214a091694feca9a73141be0e5ec14e77cad97f3e7688d",
-    "profile":  "dothome-6.dm",
-    "profileSha256":  "3393eb2f7c031cce7c7f81ef4a2704359199f5ff2f5212e37a6336f7f68854c5",
-    "notes":  "フォルダの絵を描き直した。分類を34種類に分けた。並べ方を4つの形から選べる。フォルダを広げて、開かずに中のアプリを押せる。"
+    "versionCode":  7,
+    "versionName":  "0.6.0",
+    "file":  "dothome-7.apk",
+    "size":  2728683,
+    "sha256":  "dab12905e5be8b7cb6f609dd9696f68db367b3bea4d919de2327aeb1b9d9fcf9",
+    "profile":  "dothome-7.dm",
+    "profileSha256":  "1f0a9b6488ba4d93667a3a085ef90e82c3fd3cfb40f8e277f02dc4750389d812",
+    "notes":  "AIのページと最新モデルのニュース、テーマごとのページ、自作の検索欄・音楽・電池"
 }
